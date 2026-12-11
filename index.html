@@ -712,10 +712,10 @@ html.drawer-open { overflow: hidden; }
           </div>
           <div class="fld">
             <div class="fld-top">
-              <label for="salary">Зарплата инженера в USD</label>
+              <label for="salary">Зарплата DevOps-инженера в USD</label>
               <div class="num"><input id="salary" type="number" inputmode="numeric" min="100" max="50000" step="50"><span class="unit">USD/мес</span></div>
             </div>
-            <input type="range" data-for="salary" min="100" max="50000" step="50" aria-label="Зарплата инженера">
+            <input type="range" data-for="salary" min="100" max="50000" step="50" aria-label="Зарплата DevOps-инженера">
             <span class="hint">До удержания НДФЛ. Социальный налог, премии и накладные считаются отдельно<a class="fn" href="#src-6" aria-label="Источник 6">6</a></span>
           </div>
           <details class="params-more" id="params-more">
@@ -940,7 +940,7 @@ html.drawer-open { overflow: hidden; }
           <tr id="src-3"><td>3</td><td>Эффективные рабочие дни инженера за год</td><td>225 дней</td><td><span class="kind">Расчёт</span></td><td>Около 247 восьмичасовых дней (1 979 часов по <a href="https://api-portal.gov.uz/uploads/6/2026/01/07/2080063e-a99b-1d57-9e7d-659ad7bf8852_media_30281.pdf#page=3" target="_blank" rel="noopener">календарю Узбекистана на 2026 год</a>) минус примерно 15 рабочих дней отпуска (21 календарный день по <a href="https://lex.uz/ru/docs/6257291" target="_blank" rel="noopener">ст. 217 ТК</a>) и 7 рабочих дней на больничные и другие отсутствия (допущение)</td></tr>
           <tr id="src-4"><td>4</td><td>Обновлений Kubernetes в год</td><td>3</td><td><span class="kind ext">Внешние данные</span></td><td>Релизный цикл Kubernetes: три минорных версии в год – <a href="https://kubernetes.io/releases/" target="_blank" rel="noopener">kubernetes.io/releases</a></td></tr>
           <tr id="src-5"><td>5</td><td>Обновлений самой платформы в год</td><td>3</td><td><span class="kind">Допущение</span></td><td>Частота для стартового расчёта. Можно изменить в таблице трудоёмкости</td></tr>
-          <tr id="src-6"><td>6</td><td>Зарплата инженера платформы</td><td>3 000 USD/мес</td><td><span class="kind">Допущение</span></td><td>Стартовая начисленная зарплата для расчёта. Укажите свою ставку</td></tr>
+          <tr id="src-6"><td>6</td><td>Зарплата DevOps-инженера</td><td>1 900 USD/мес</td><td><span class="kind">Оценка</span></td><td>Ориентир для DevOps-инженера с опытом 3–6 лет. По <a href="https://humancapital.uz/analytics-salaries-en.html" target="_blank" rel="noopener">обзору Human and Capital</a> медиана ожиданий в 103 резюме – 20 млн сумов на руки. При НДФЛ 12% и курсе 12 147,71 сума за доллар на 11.12.2026 это около 1 871 USD до налога. Для расчёта округлено до 1 900 USD</td></tr>
           <tr id="src-7"><td>7</td><td>Трудоёмкость операций на кластере</td><td>таблица выше</td><td><span class="kind">Допущение</span></td><td>Стартовые оценки по исходной модели TCO. Уточните по процессам вашей команды</td></tr>
           <tr id="src-8"><td>8</td><td>Команды своей сборки и своей платформы</td><td>4 чел. × 12 мес., 2 + 1,5 FTE; 15 чел.</td><td><span class="kind">Допущение</span></td><td>Оценки на создание и сопровождение сборки, ИБ и разработку своей платформы</td></tr>
           <tr id="src-9"><td>9</td><td>Премии, накладные, индексация</td><td>15%, 30%, 10%</td><td><span class="kind">Допущение</span></td><td>Стартовые параметры модели. Укажите свои значения</td></tr>
@@ -1029,7 +1029,7 @@ html.drawer-open { overflow: hidden; }
 <script>
 (function () {
   var DEFAULTS = {
-    stack: 'have', updates: true, vulns: true, clusters: 5, nodes: 20, years: 5, mode: '24x7', salary: 3000,
+    stack: 'have', updates: true, vulns: true, clusters: 5, nodes: 20, years: 5, mode: '24x7', salary: 1900,
     clustersEnd: 5,
     bonus: 15, socialTax: 12, overhead: 30, indexation: 10, diyPremium: 35,
     buildTeam: 4, buildMonths: 12, maintFte: 2, automation: 50,
